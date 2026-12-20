@@ -15,16 +15,16 @@
     "minimum_version_code": 0
   },
   "daima_com.daima.im.ai": {
-    "apk_size_bytes": 221250007,
-    "apk_md5": "a348fdd18e472c2d2d289c1e9edbc25c",
-    "version_name": "26.08.20",
-    "version_code": 202608200,
+    "apk_size_bytes": 72583011,
+    "apk_md5": "ff8eb3c38e39788170c0e244c8bc8cb6",
+    "version_name": "26.12.10",
+    "version_code": 202612100,
     "application_id": "com.daima.im.ai",
     "download_urls": [
-      "https://xs-oss.dmds.xyz/lushilin2/uploads/app_update/9/202608200.apk"
+      "https://xs-oss.dmds.xyz/lushilin2/uploads/app_update/9/202612100.apk"
     ],
     "store_url": "",
-    "release_notes": "版本 26.08.20 更新",
+    "release_notes": "### 更新\n- 优化使用体验。",
     "minimum_version_name": "",
     "minimum_version_code": 0
   },

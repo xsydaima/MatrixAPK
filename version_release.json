@@ -15,16 +15,16 @@
     "minimum_version_code": 0
   },
   "daima_com.daima.im.ai": {
-    "apk_size_bytes": 72583043,
-    "apk_md5": "a1edd457d7c46842ae53623db976685c",
-    "version_name": "26.12.09",
-    "version_code": 202612090,
+    "apk_size_bytes": 221250007,
+    "apk_md5": "a348fdd18e472c2d2d289c1e9edbc25c",
+    "version_name": "26.08.20",
+    "version_code": 202608200,
     "application_id": "com.daima.im.ai",
     "download_urls": [
-      "https://xs-oss.dmds.xyz/lushilin2/uploads/app_update/9/202612090.apk"
+      "https://xs-oss.dmds.xyz/lushilin2/uploads/app_update/9/202608200.apk"
     ],
     "store_url": "",
-    "release_notes": "## 更新日志\n\n- 新增面对面同声传译和语音音色设置。\n- 优化聊天语音转文字的速度与稳定性。\n- 新增通讯录“服务号”入口，完善群聊消息已读/未读详情。\n- 优化服务号、算力令牌和设备页面的使用体验。\n- 修复投票闪退、更新提醒异常等问题，提升整体稳定性。",
+    "release_notes": "版本 26.08.20 更新",
     "minimum_version_name": "",
     "minimum_version_code": 0
   },
